@@ -1,0 +1,13 @@
+{
+  "name": "Kannaadi.Ai",
+  "short_name": "Kannaadi.Ai",
+  "description": "AI virtual try-on for jewellery, fashion and retail.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#000000",
+  "theme_color": "#F5F1E8",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

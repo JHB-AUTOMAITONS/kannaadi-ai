@@ -21,7 +21,7 @@ export function Footer() {
       <div className="container-x relative z-10 pt-14 pb-8 md:pt-20">
         <div className="grid gap-12 md:grid-cols-[1.3fr_1fr_1.4fr] md:gap-10">
           <div className="flex max-w-sm flex-col gap-5">
-            <Logo />
+            <Logo className="[&>img]:size-20 md:[&>img]:size-24" />
             <p className="text-[0.98rem] leading-relaxed text-muted-foreground">
               AI-powered virtual try on for fashion and retail — online, in store and at events.
             </p>

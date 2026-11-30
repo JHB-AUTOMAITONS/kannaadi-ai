@@ -23,7 +23,7 @@ const organization = () => ({
   '@id': ORG_ID,
   name: SITE.name,
   url: `${SITE.url}/`,
-  logo: absoluteUrl('/favicon.svg'),
+  logo: absoluteUrl('/logo.png'),
   description:
     'Kannaadi.Ai is a fashion technology company building AI-powered virtual try-on and digital fashion experiences for retail.',
 })
