@@ -78,6 +78,21 @@ function Blocks({ blocks }: { blocks: Block[] }) {
             </table>
           </div>
         )
+      case 'image':
+        return (
+          <figure key={i} className="max-w-[68ch]">
+            <img
+              src={b.src}
+              width={b.width}
+              height={b.height}
+              alt={b.alt}
+              loading="lazy"
+              decoding="async"
+              className="h-auto w-full rounded-2xl border border-border"
+            />
+            {b.caption && <figcaption className="mt-2 text-[0.9rem] leading-snug text-muted-foreground">{b.caption}</figcaption>}
+          </figure>
+        )
       case 'callout':
         return (
           <aside key={i} className="theme-sand max-w-[68ch] rounded-3xl border border-border bg-background p-6 md:p-7">

@@ -12,6 +12,7 @@ export type Block =
   | { type: 'ol'; items: string[] }
   | { type: 'callout'; title: string; text: string }
   | { type: 'table'; caption: string; head: string[]; rows: string[][] }
+  | { type: 'image'; src: string; width: number; height: number; alt: string; caption?: string }
 
 export interface BlogImage {
   /** 1200×630 JPEG — used for Open Graph / Twitter cards and as the schema image */
