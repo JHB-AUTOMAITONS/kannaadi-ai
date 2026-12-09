@@ -23,6 +23,7 @@ import { post as benefitsAiVirtualTryOnTechnologyFashionRetailers } from './bene
 import { post as aiProductPhotographyForClothingBrands } from './ai-product-photography-for-clothing-brands'
 import { post as aiPhotoBoothForRetailStores } from './ai-photo-booth-for-retail-stores'
 import { post as textileShowroomTechnology } from './textile-showroom-technology'
+import { post as interactiveKioskSoftwareForRetailStores } from './interactive-kiosk-software-for-retail-stores'
 
 export type { BlogPost, Block } from './types'
 
@@ -30,7 +31,7 @@ export type { BlogPost, Block } from './types'
  * Register new articles here. Order does not matter: the list is sorted newest first.
  * Drafts are exposed only by the dev server; production builds contain published articles exclusively.
  */
-const ALL: BlogPost[] = [textileShowroomTechnology, aiPhotoBoothForRetailStores, aiProductPhotographyForClothingBrands, bestAiVirtualTryOnSoftwareForClothingStores, aiVirtualTryOnSolutionsForBoutiques, aiPoweredFashionExperiences, benefitsAiVirtualTryOnTechnologyFashionRetailers, virtualTryOnKiosksInStoreCustomerExperience, spectaclesVirtualTryOn, aiTransformingInStoreShoppingExperience, aiOutfitGenerator, tryOnClothingVirtually, eyewearVirtualTryOn, chooseBestAiVirtualTryOnSoftware, modernizeFashionStoreWithAiTechnology, aiVirtualTryOnSoftwareVsTraditionalFittingRooms, aiVirtualTryOnKioskFashionRetailStores, virtualFittingRoomSoftware, virtualTryOnClothesIndia, virtualFittingRoomTechnology, aiOutfitGeneratorForFashionStores, aiShoppingAssistantFashionEcommerce, aiFashionModelGeneratorForEcommerce, smartRetailSolutionsForFashionStores]
+const ALL: BlogPost[] = [interactiveKioskSoftwareForRetailStores, textileShowroomTechnology, aiPhotoBoothForRetailStores, aiProductPhotographyForClothingBrands, bestAiVirtualTryOnSoftwareForClothingStores, aiVirtualTryOnSolutionsForBoutiques, aiPoweredFashionExperiences, benefitsAiVirtualTryOnTechnologyFashionRetailers, virtualTryOnKiosksInStoreCustomerExperience, spectaclesVirtualTryOn, aiTransformingInStoreShoppingExperience, aiOutfitGenerator, tryOnClothingVirtually, eyewearVirtualTryOn, chooseBestAiVirtualTryOnSoftware, modernizeFashionStoreWithAiTechnology, aiVirtualTryOnSoftwareVsTraditionalFittingRooms, aiVirtualTryOnKioskFashionRetailStores, virtualFittingRoomSoftware, virtualTryOnClothesIndia, virtualFittingRoomTechnology, aiOutfitGeneratorForFashionStores, aiShoppingAssistantFashionEcommerce, aiFashionModelGeneratorForEcommerce, smartRetailSolutionsForFashionStores]
 
 export const BLOG_BASE = '/blog'
 export const PAGE_SIZE = 9
