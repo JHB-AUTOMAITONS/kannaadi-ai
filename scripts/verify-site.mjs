@@ -21,7 +21,7 @@ const EXPECTED = [
   '/', '/features/', '/for-businesses/', '/for-businesses/fashion-stores/', '/for-businesses/saree-ethnic-stores/',
   '/for-businesses/bridal-stores/', '/for-businesses/boutiques/', '/for-businesses/shopping-malls/',
   '/for-businesses/events-exhibitions/', '/for-businesses/jewellery-stores/', '/for-businesses/eyewear-stores/',
-  '/use-cases/', '/about/', '/book-a-demo/', '/contact/',
+  '/use-cases/', '/about/', '/book-a-demo/', '/contact/', '/virtual-try-on-salem/',
 ]
 const EXPECTED_PRIMARY = {
   '/': 'AI virtual try on',
@@ -31,6 +31,7 @@ const EXPECTED_PRIMARY = {
   '/about/': 'fashion technology company',
   '/book-a-demo/': 'virtual try on software',
   '/contact/': 'virtual try on company',
+  '/virtual-try-on-salem/': 'virtual try on in Salem',
   '/for-businesses/fashion-stores/': 'virtual try on for fashion stores',
   '/for-businesses/saree-ethnic-stores/': 'virtual try on saree',
   '/for-businesses/bridal-stores/': 'virtual try on wedding dresses',

@@ -20,6 +20,7 @@ export const ROUTES: RouteDef[] = [
   { id: 'events-exhibitions', path: '/for-businesses/events-exhibitions/', load: () => import('@/pages/businesses/EventsExhibitions') },
   { id: 'jewellery-stores', path: '/for-businesses/jewellery-stores/', load: () => import('@/pages/businesses/JewelleryStores') },
   { id: 'eyewear-stores', path: '/for-businesses/eyewear-stores/', load: () => import('@/pages/businesses/EyewearStores') },
+  { id: 'virtual-try-on-salem', path: '/virtual-try-on-salem/', load: () => import('@/pages/SalemLanding') },
   { id: 'use-cases', path: '/use-cases/', load: () => import('@/pages/UseCases') },
   { id: 'about', path: '/about/', load: () => import('@/pages/About') },
   { id: 'book-a-demo', path: '/book-a-demo/', load: () => import('@/pages/BookDemo') },

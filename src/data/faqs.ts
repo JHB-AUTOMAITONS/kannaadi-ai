@@ -1,6 +1,32 @@
 import { BUSINESSES, type Faq } from './businesses'
 
 const generic: Record<string, Faq[]> = {
+  '/virtual-try-on-salem/': [
+    {
+      q: 'Is virtual try on available in Salem?',
+      a: 'Yes. Kannaadi.Ai can be set up for showrooms and stores in Salem. Virtual try on runs on a kiosk or screen in your shop, or on your website, so customers can preview a look on themselves before staff bring pieces out. Book a demo and we will show it with products like yours.',
+    },
+    {
+      q: 'Which Salem businesses can use virtual try on?',
+      a: 'Saree and textile showrooms, ethnic and bridal wear stores, boutiques, jewellers, optical shops and multi-brand fashion stores. Each type has its own page on this site, and the right starting range is agreed with you in a demo.',
+    },
+    {
+      q: 'Can virtual try on help a saree showroom in Salem?',
+      a: 'It gives shoppers a preview of colour, border and pallu on themselves before a saree is unfolded, so staff can focus on the pieces the customer already likes. A preview is a guide, not a guarantee of how a saree will drape in person.',
+    },
+    {
+      q: 'Does it replace our sales staff or the trial room?',
+      a: 'No. It helps customers narrow down choices; your team still advises, measures and fits. We do not promise specific sales results, because they depend on your range, footfall and how your team uses it.',
+    },
+    {
+      q: 'Do I need special hardware in my shop?',
+      a: 'A walk-up kiosk or a screen with a camera is the usual setup in a shop. Where to place it and what to start with is agreed in a demo. You can also offer the same try-on on your website.',
+    },
+    {
+      q: 'How do I get virtual try on for my Salem store?',
+      a: 'Book a demo. Bring a shortlist of products and an idea of where you would use it — on the shop floor, online or both — and we will talk through scope and rollout with you.',
+    },
+  ],
   '/': [
     {
       q: 'What is AI Virtual Try On software?',

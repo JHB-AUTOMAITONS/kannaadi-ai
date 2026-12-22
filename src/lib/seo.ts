@@ -134,6 +134,7 @@ function structuredData(meta: PageMeta): object {
       serviceType: 'AI virtual try on',
       provider: { '@id': ORG_ID },
       audience: { '@type': 'BusinessAudience', name: b?.name ?? meta.name },
+      ...(meta.area ? { areaServed: { '@type': 'City', name: meta.area, containedInPlace: { '@type': 'State', name: 'Tamil Nadu' } } } : {}),
       url,
     })
   }

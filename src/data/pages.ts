@@ -31,6 +31,8 @@ export interface PageMeta {
   noindex?: boolean
   /** ISO date for the sitemap <lastmod>; defaults to the build date */
   lastmod?: string
+  /** Local landing page: the place the page targets (adds `areaServed` to the Service schema) */
+  area?: string
 }
 
 const core: PageMeta[] = [
@@ -123,6 +125,20 @@ const core: PageMeta[] = [
     priority: 0.5,
     changefreq: 'monthly',
     parent: '/',
+  },
+  {
+    path: '/virtual-try-on-salem/',
+    name: 'Virtual Try On in Salem',
+    title: 'Virtual Try On in Salem for Showrooms & Stores | Kannaadi.Ai',
+    description:
+      'Virtual try on in Salem for saree showrooms, textile shops, jewellers and fashion stores. Let customers preview looks on themselves. Book a Kannaadi.Ai demo.',
+    primary: 'virtual try on in Salem',
+    secondary: ['virtual try on saree Salem', 'virtual fitting room Salem', 'AI try on for Salem showrooms', 'virtual try on software Salem'],
+    schema: 'service',
+    priority: 0.8,
+    changefreq: 'monthly',
+    parent: '/',
+    area: 'Salem',
   },
 ]
 
