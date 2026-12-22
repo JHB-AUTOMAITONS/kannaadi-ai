@@ -1,11 +1,12 @@
 import { scene } from '@/lib/images'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
-import { ChevronDown, Menu, X } from 'lucide-react'
+import { ChevronDown, MapPin, Menu, X } from 'lucide-react'
 import { Logo } from '@/components/ui/Logo'
 import { Cta } from '@/components/ui/Cta'
 import { Link005 } from '@/components/ui/skiper-ui/skiper40'
 import { BUSINESSES } from '@/data/businesses'
+import { LOCATIONS } from '@/data/locations'
 import { useDesktop } from '@/hooks/use-media'
 import { cn } from '@/lib/utils'
 
@@ -13,6 +14,7 @@ const LINKS = [
   { to: '/features/', label: 'Features' },
   { to: '/for-businesses/', label: 'For Businesses', mega: true },
   { to: '/use-cases/', label: 'Use Cases' },
+  { label: 'Locations', locations: true },
   { to: '/blog', label: 'Blog' },
   { to: '/about/', label: 'About' },
 ] as const
@@ -102,7 +104,9 @@ export function Header() {
 
         <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
           {LINKS.map((l) =>
-            'mega' in l ? (
+            'locations' in l ? (
+              <LocationsNav key={l.label} pathname={pathname} />
+            ) : 'mega' in l ? (
               <div
                 key={l.to}
                 ref={megaWrap}
@@ -166,6 +170,83 @@ export function Header() {
   )
 }
 
+/** Desktop "Locations" dropdown: one entry per local landing page. Opens on hover, click or keyboard. */
+function LocationsNav({ pathname }: { pathname: string }) {
+  const [openAt, setOpenAt] = useState<string | null>(null)
+  const open = openAt === pathname
+  const wrap = useRef<HTMLDivElement>(null)
+  const btn = useRef<HTMLButtonElement>(null)
+  const timer = useRef<number>(0)
+  const set = useCallback((v: boolean) => setOpenAt(v ? pathname : null), [pathname])
+  const active = LOCATIONS.some((x) => x.path === pathname)
+
+  useEffect(() => {
+    if (!open) return
+    const key = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        set(false)
+        btn.current?.focus()
+      }
+    }
+    const click = (e: PointerEvent) => {
+      if (!wrap.current?.contains(e.target as Node)) set(false)
+    }
+    document.addEventListener('keydown', key)
+    document.addEventListener('pointerdown', click)
+    return () => {
+      document.removeEventListener('keydown', key)
+      document.removeEventListener('pointerdown', click)
+    }
+  }, [open, set])
+
+  return (
+    <div
+      ref={wrap}
+      className="relative flex items-center"
+      onMouseEnter={() => {
+        window.clearTimeout(timer.current)
+        set(true)
+      }}
+      onMouseLeave={() => {
+        window.clearTimeout(timer.current)
+        timer.current = window.setTimeout(() => set(false), 140)
+      }}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget as Node)) set(false)
+      }}
+    >
+      <button
+        ref={btn}
+        type="button"
+        aria-expanded={open}
+        aria-controls="locations-menu"
+        onClick={() => set(!open)}
+        className={cn(linkCls(active), 'gap-1.5 pr-3')}
+      >
+        Locations
+        <ChevronDown aria-hidden="true" className={cn('size-4 transition-transform duration-300', open && 'rotate-180')} />
+      </button>
+      <div id="locations-menu" hidden={!open} className={cn('theme-dark absolute top-full left-0 z-50 w-72 pt-3', open && 'animate-in fade-in-0 slide-in-from-top-1 duration-200')}>
+        <ul className="overflow-hidden rounded-3xl border border-border bg-popover/95 p-2 shadow-[0_30px_80px_-20px_rgb(0_0_0/0.55)] backdrop-blur-xl">
+          {LOCATIONS.map((x) => (
+            <li key={x.path}>
+              <Link005 href={x.path} onClick={() => set(false)} className="gap-3 rounded-xl p-2 text-foreground">
+                <span className="z-0 grid size-10 shrink-0 place-items-center rounded-lg bg-foreground/10">
+                  <MapPin aria-hidden="true" className="size-5" />
+                </span>
+                <span className="z-0 flex min-w-0 flex-col py-0.5">
+                  <span className="text-[0.95rem] leading-tight font-medium">{x.name}</span>
+                  <span className="mt-0.5 line-clamp-2 text-xs opacity-65">{x.blurb}</span>
+                </span>
+              </Link005>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  )
+}
+
 function MegaMenu({ open, onNavigate }: { open: boolean; onNavigate: () => void }) {
   return (
     <div
@@ -223,6 +304,7 @@ function MegaMenu({ open, onNavigate }: { open: boolean; onNavigate: () => void 
 function MobileMenu({ open, onClose, onEscape }: { open: boolean; onClose: () => void; onEscape: () => void }) {
   const panel = useRef<HTMLDivElement>(null)
   const [biz, setBiz] = useState(false)
+  const [loc, setLoc] = useState(false)
 
   useEffect(() => {
     if (!open) return
@@ -289,8 +371,33 @@ function MobileMenu({ open, onClose, onEscape }: { open: boolean; onClose: () =>
         <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
           <nav aria-label="Mobile" className="flex flex-col">
             {LINKS.map((l, i) => (
-              <div key={l.to} className="border-b border-border" style={{ transitionDelay: open ? `${120 + i * 55}ms` : '0ms' }}>
-                {'mega' in l ? (
+              <div key={l.label} className="border-b border-border" style={{ transitionDelay: open ? `${120 + i * 55}ms` : '0ms' }}>
+                {'locations' in l ? (
+                  <>
+                    <div className="flex items-center justify-between">
+                      <span className="py-2.5 text-[1.4rem] leading-none font-semibold tracking-[-0.03em]">{l.label}</span>
+                      <button
+                        type="button"
+                        aria-expanded={loc}
+                        aria-controls="mobile-locations"
+                        aria-label="Show locations"
+                        onClick={() => setLoc((v) => !v)}
+                        className="grid size-11 place-items-center rounded-full border border-border"
+                      >
+                        <ChevronDown aria-hidden="true" className={cn('size-5 transition-transform duration-300', loc && 'rotate-180')} />
+                      </button>
+                    </div>
+                    <ul id="mobile-locations" hidden={!loc} className="mb-4 grid grid-cols-1 gap-0.5 rounded-2xl bg-muted/60 p-2">
+                      {LOCATIONS.map((x) => (
+                        <li key={x.path}>
+                          <Link to={x.path} onClick={onClose} className="flex min-h-11 items-center rounded-xl px-3 text-[0.95rem] font-medium hover:bg-foreground/10">
+                            {x.name}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                ) : 'mega' in l ? (
                   <>
                     <div className="flex items-center justify-between">
                       <Link to={l.to} onClick={onClose} className="py-2.5 text-[1.4rem] leading-none font-semibold tracking-[-0.03em]">
