@@ -28,7 +28,7 @@ export const post: BlogPost = {
   },
   primaryKeyword: 'virtual fitting room',
   secondaryKeywords: ['online fashion shopping', 'AI-powered fashion technology', 'outfit visualization', 'digital fashion experience'],
-  related: ['virtual-try-on-clothes-india'],
+  related: ['virtual-trial-room', 'virtual-try-on-clothes-india'],
   blocks: [
     {
       type: 'p',

@@ -46,7 +46,7 @@ export const post: BlogPost = {
     'virtual try-on for clothing stores',
     'smart retail solutions',
   ],
-  related: ['ai-outfit-generator-for-fashion-stores', 'smart-retail-solutions-for-fashion-stores', 'virtual-fitting-room-technology'],
+  related: ['virtual-trial-room', 'ai-outfit-generator-for-fashion-stores', 'smart-retail-solutions-for-fashion-stores', 'virtual-fitting-room-technology'],
   blocks: [
     {
       type: 'p',
