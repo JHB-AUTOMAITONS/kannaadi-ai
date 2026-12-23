@@ -26,7 +26,7 @@ export const post: BlogPost = {
     card: { src: '/images/blog/ai-outfit-generator-for-fashion-stores-600.webp', width: 600 },
     alt: 'Illustration of a standing touchscreen kiosk in a shopping-mall concourse, showing a red gown on a dress form with a row of colour swatches beneath it.',
   },
-  primaryKeyword: 'AI outfit generator',
+  primaryKeyword: 'AI outfit generator for fashion stores',
   secondaryKeywords: [
     'virtual try-on software for fashion stores',
     'AI virtual try-on',
@@ -38,7 +38,7 @@ export const post: BlogPost = {
   blocks: [
     {
       type: 'p',
-      text: 'Helping a customer picture an outfit is one of the hardest parts of selling clothes in a physical store. Racks hold hundreds of pieces, fitting rooms are limited, and many shoppers cannot tell which colour or style to try first. An AI outfit generator is one way to help: software that suggests how pieces could come together, so a customer can see the idea on a screen before walking to the fitting room. This guide is for clothing showrooms, boutiques and fashion retailers weighing up the technology for the shop floor.',
+      text: 'Helping a customer picture an outfit is one of the hardest parts of selling clothes in a physical store. Racks hold hundreds of pieces, fitting rooms are limited, and many shoppers cannot tell which colour or style to try first. An AI outfit generator for fashion stores is one way to help: software that suggests how pieces could come together, so a customer can see the idea on a screen before walking to the fitting room. This guide is for clothing showrooms, boutiques and fashion retailers weighing up the technology for the shop floor.',
     },
     {
       type: 'p',
@@ -112,7 +112,7 @@ export const post: BlogPost = {
       text: 'Virtual outfit visualisation shows how a style and colour might look. It does not guarantee that a garment will fit, and it cannot reproduce fabric weight or drape exactly. Keep your size charts, fitting rooms and staff advice.',
     },
 
-    { type: 'h2', id: 'how-to-choose-an-ai-outfit-generator', text: 'How to choose the right AI outfit generator for your fashion store' },
+    { type: 'h2', id: 'how-to-choose-an-ai-outfit-generator', text: 'How to choose an AI outfit generator for fashion stores' },
     { type: 'p', text: 'A short buyer’s checklist, in the order most stores find useful:' },
     {
       type: 'ol',
