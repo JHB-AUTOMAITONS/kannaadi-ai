@@ -42,7 +42,7 @@ export const post: BlogPost = {
     'virtual dressing room',
     'virtual changing room',
   ],
-  related: ['virtual-fitting-room-software', 'virtual-fitting-room-technology', 'virtual-try-on-clothes-india'],
+  related: ['ai-saree-draping-software', 'virtual-fitting-room-software', 'virtual-fitting-room-technology', 'virtual-try-on-clothes-india'],
   blocks: [
     { type: 'p', text: 'A **virtual trial room** is a screen-based tool that shows a garment on a shopper digitally, so they can judge colour, shape and style without changing clothes. In a shop it usually runs on a kiosk or screen with a camera; online it runs on a website. It helps shoppers shortlist. It does not confirm size or fit.' },
     { type: 'callout', title: 'Quick answer', text: '**What it does:** previews clothes on the shopper. **Where it runs:** in-store kiosk, screen or website. **What it cannot do:** guarantee fit, fabric feel or exact colour. **Best for:** helping customers choose which pieces to take into the physical trial room.' },

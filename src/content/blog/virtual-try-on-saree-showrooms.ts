@@ -52,7 +52,7 @@ export const post: BlogPost = {
     'Virtual try-on for traditional clothing',
     'AI technology for fashion retail',
   ],
-  related: ['textile-showroom-technology', 'virtual-try-on-clothes-india', 'interactive-kiosk-software-for-retail-stores'],
+  related: ['ai-saree-draping-software', 'textile-showroom-technology', 'virtual-try-on-clothes-india', 'interactive-kiosk-software-for-retail-stores'],
   blocks: [
     { type: 'p', text: 'A saree shopper in India today may have browsed catalogues on a phone, saved a few drapes from social media and asked a cousin for opinions before reaching your door. They still want to feel the fabric, but they now expect a showroom to help them explore more, sooner. **Virtual try-on for saree showrooms** is one way to meet that expectation: a screen where a customer can see a visual preview of a chosen piece before staff unfold it.' },
     { type: 'p', text: 'Traditionally, a customer sees sarees one at a time. A salesperson unfolds a piece, drapes it across a shoulder and brings out the next. That personal service is a strength worth keeping. AI virtual try-on adds a digital visualisation step in front of it. It is a visual preview only. It does not replace physical trial, and it does not confirm fabric feel, drape or measurements.' },
