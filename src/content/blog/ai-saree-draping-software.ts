@@ -35,6 +35,8 @@ export const post: BlogPost = {
   primaryKeyword: 'AI saree draping software',
   secondaryKeywords: [
     'saree draping software',
+    'AI saree draping',
+    'saree draping styles',
     'digital saree draping software',
     'online saree draping software',
     'saree draping software price',
@@ -46,6 +48,16 @@ export const post: BlogPost = {
   blocks: [
     { type: 'p', text: '**AI saree draping software** is a tool that creates a digital preview of a saree on a person, using a photo or camera image and an image of the saree. Showrooms use it to help customers compare colours, borders and designs before staff unfold each piece. The preview is a guide, not a real drape.' },
     { type: 'callout', title: 'Quick answer', text: '**Good for:** shortlisting sarees by colour and design. **Not for:** judging fabric, fall, weight or exact pleats. **Before buying:** test it with your own sarees and ask for the full cost in writing.' },
+
+    { type: 'h2', id: 'what-is-saree-draping', text: 'What is saree draping?' },
+    { type: 'p', text: 'Saree draping is the way a long, unstitched length of fabric, usually about five and a half to nine yards, is wrapped, pleated and arranged on the body. The **pleats** give it shape, the **pallu** is the end that falls over the shoulder and the **border** frames the design. The same saree can look quite different from one drape to another.' },
+    { type: 'table', caption: 'Common saree draping styles', head: ['Style', 'Known for'], rows: [
+      ['Nivi', 'The most widely worn style: front pleats with the pallu over the left shoulder'],
+      ['Madisar', 'A nine-yard drape traditionally worn by Tamil Brahmin women'],
+      ['Bengali', 'Broad box pleats, with the pallu often brought back to the front'],
+      ['Nauvari (Maharashtrian)', 'A nine-yard drape tucked between the legs, similar to a dhoti'],
+      ['Gujarati', 'The pallu comes over the right shoulder and spreads across the front'],
+    ] },
 
     { type: 'h2', id: 'what-it-does', text: 'What does AI saree draping software do?' },
     { type: 'p', text: 'The name covers quite different products, so check which one you are being shown:' },
@@ -102,6 +114,8 @@ export const post: BlogPost = {
     { type: 'p', text: 'Kannaadi.Ai offers AI virtual try-on for clothing and ethnic wear, showing the chosen garment on the shopper through web, kiosk and in-store screens. It is a general try-on product: we do not publish a dedicated saree draping simulation or a choice of drape styles. See the [saree and ethnic stores page](/for-businesses/saree-ethnic-stores/), then [book a demo](/book-a-demo/) with a few of your own sarees and judge the preview yourself.' },
 
     { type: 'h2', id: 'frequently-asked-questions', text: 'Frequently asked questions' },
+    { type: 'h3', text: 'What is saree draping?' },
+    { type: 'p', text: 'It is the method of wrapping, pleating and arranging an unstitched saree on the body. Styles such as Nivi, Madisar and Bengali differ mainly in how the pleats and pallu are placed.' },
     { type: 'h3', text: 'Can AI drape a saree on a photo?' },
     { type: 'p', text: 'Yes, many tools can generate that kind of image. It is a visual approximation and pleats or borders may differ from the real saree.' },
     { type: 'h3', text: 'Is an AI tool for saree draping accurate?' },
