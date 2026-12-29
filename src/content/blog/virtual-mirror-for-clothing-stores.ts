@@ -42,7 +42,7 @@ export const post: BlogPost = {
     'virtual mirror for shopping',
     'virtual mirror try on clothes',
   ],
-  related: ['virtual-trial-room', 'ai-virtual-try-on-kiosk-fashion-retail-stores', 'interactive-kiosk-software-for-retail-stores'],
+  related: ['virtual-try-on-software-price-in-india', 'virtual-trial-room', 'ai-virtual-try-on-kiosk-fashion-retail-stores', 'interactive-kiosk-software-for-retail-stores'],
   blocks: [
     { type: 'p', text: 'A **virtual mirror for clothing stores** is a screen with a camera that shows a shopper a digital preview of clothes on themselves, so they can compare colours and styles without changing. Stores use it to help customers shortlist before the trial room. It does not confirm size or fit.' },
     { type: 'callout', title: 'Quick answer', text: '**Buy it for:** faster shortlisting and an interactive shop floor. **Do not buy it for:** size or fit checks. **Cost depends on:** screen hardware, software plan, catalogue setup and support. **Before paying:** test it with your own garments.' },
