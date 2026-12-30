@@ -39,7 +39,7 @@ export const post: BlogPost = {
     'virtual try on SaaS',
     'virtual try on kiosk price',
   ],
-  related: ['virtual-mirror-for-clothing-stores', 'choose-best-ai-virtual-try-on-software', 'virtual-trial-room'],
+  related: ['virtual-try-on-companies-in-india', 'virtual-mirror-for-clothing-stores', 'choose-best-ai-virtual-try-on-software', 'virtual-trial-room'],
   blocks: [
     { type: 'p', text: 'There is no single **virtual try on software price in India**. The cost depends on the pricing model, where you use it (website, in-store screen or kiosk), how many products you add, how often shoppers use it and what support you need. Ask vendors for an itemised written quote before comparing them.' },
     { type: 'callout', title: 'Quick answer', text: '**Biggest cost drivers:** hardware, usage volume, catalogue size, number of branches and support. **Compare on:** total first-year cost and yearly renewal, not the monthly headline. **Before paying:** test with your own products.' },
