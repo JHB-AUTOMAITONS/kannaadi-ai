@@ -7,4 +7,5 @@ export interface Location {
 
 export const LOCATIONS: Location[] = [
   { name: 'Salem', path: '/virtual-try-on-salem/', blurb: 'Virtual try on for Salem showrooms & stores' },
+  { name: 'Coimbatore', path: '/virtual-try-on-coimbatore/', blurb: 'Virtual try on for Coimbatore stores & garment brands' },
 ]

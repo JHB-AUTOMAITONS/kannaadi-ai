@@ -10,6 +10,7 @@ const EXPLORE = [
   { to: '/features/', label: 'Features' },
   { to: '/use-cases/', label: 'Use Cases' },
   { to: '/virtual-try-on-salem/', label: 'Virtual Try On in Salem' },
+  { to: '/virtual-try-on-coimbatore/', label: 'Virtual Try On in Coimbatore' },
   { to: '/blog', label: 'Blog' },
   { to: '/about/', label: 'About' },
   { to: '/book-a-demo/', label: 'Book a Demo' },

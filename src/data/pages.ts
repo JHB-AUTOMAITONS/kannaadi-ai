@@ -140,6 +140,20 @@ const core: PageMeta[] = [
     parent: '/',
     area: 'Salem',
   },
+  {
+    path: '/virtual-try-on-coimbatore/',
+    name: 'Virtual Try On in Coimbatore',
+    title: 'Virtual Try On in Coimbatore for Stores & Brands | Kannaadi.Ai',
+    description:
+      'Virtual try on in Coimbatore for fashion stores, textile showrooms, garment brands and jewellers. Shoppers preview looks on themselves. Book a demo.',
+    primary: 'virtual try on in Coimbatore',
+    secondary: ['virtual trial room Coimbatore', 'virtual fitting room Coimbatore', 'virtual try on for Coimbatore stores', 'virtual try on software Coimbatore'],
+    schema: 'service',
+    priority: 0.8,
+    changefreq: 'monthly',
+    parent: '/',
+    area: 'Coimbatore',
+  },
 ]
 
 const industryCopy: Record<string, { title: string; description: string; secondary: string[] }> = {

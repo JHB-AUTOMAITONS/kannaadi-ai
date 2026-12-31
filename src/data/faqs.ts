@@ -27,6 +27,32 @@ const generic: Record<string, Faq[]> = {
       a: 'Book a demo. Bring a shortlist of products and an idea of where you would use it — on the shop floor, online or both — and we will talk through scope and rollout with you.',
     },
   ],
+  '/virtual-try-on-coimbatore/': [
+    {
+      q: 'Is virtual try on available in Coimbatore?',
+      a: 'Yes. Kannaadi.Ai can be set up for stores and brands in Coimbatore, on an in-store kiosk or screen, or on your website. Book a demo and we will show it with products like yours.',
+    },
+    {
+      q: 'Which Coimbatore businesses is it suited to?',
+      a: 'Fashion and multi-brand stores, textile and saree showrooms, garment brands with their own retail or website, jewellers, optical shops, malls and exhibitors.',
+    },
+    {
+      q: 'Can a garment brand use it for online sales?',
+      a: 'The try-on is designed for web as well as in-store screens. How your products are prepared and where it sits on your site is agreed in a demo.',
+    },
+    {
+      q: 'Can we use it at an exhibition or trade fair?',
+      a: 'Yes, the kiosk experience is designed for stalls, pop-ups and launches as well as stores. Check the space, power and internet at your venue in advance.',
+    },
+    {
+      q: 'Does a preview confirm size and fit?',
+      a: 'No. It helps shoppers judge colour and style. Size, fit and fabric are still checked in the trial room with your staff.',
+    },
+    {
+      q: 'What does it cost for a Coimbatore store?',
+      a: 'There is no fixed list price. It depends on screens, branches, products and support, so ask for an itemised quote in your demo.',
+    },
+  ],
   '/': [
     {
       q: 'What is AI Virtual Try On software?',

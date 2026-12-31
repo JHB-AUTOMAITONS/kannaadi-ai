@@ -21,6 +21,7 @@ export const ROUTES: RouteDef[] = [
   { id: 'jewellery-stores', path: '/for-businesses/jewellery-stores/', load: () => import('@/pages/businesses/JewelleryStores') },
   { id: 'eyewear-stores', path: '/for-businesses/eyewear-stores/', load: () => import('@/pages/businesses/EyewearStores') },
   { id: 'virtual-try-on-salem', path: '/virtual-try-on-salem/', load: () => import('@/pages/SalemLanding') },
+  { id: 'virtual-try-on-coimbatore', path: '/virtual-try-on-coimbatore/', load: () => import('@/pages/CoimbatoreLanding') },
   { id: 'use-cases', path: '/use-cases/', load: () => import('@/pages/UseCases') },
   { id: 'about', path: '/about/', load: () => import('@/pages/About') },
   { id: 'book-a-demo', path: '/book-a-demo/', load: () => import('@/pages/BookDemo') },
